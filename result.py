@@ -20,4 +20,8 @@ def calculate_result(marks):
         "average": average,
         "status": status
     }
-#Updated application code 
+# Example
+print(calculate_result([80, 70, 90]))
+
+# Updated application code
+# This is a harmless change that allows us to demonstrate the pipeline trigger.
